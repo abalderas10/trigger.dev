@@ -1,0 +1,15 @@
+{
+  "buildCommand": "npm run build",
+  "outputDirectory": "dist",
+  "installCommand": "npm install",
+  "framework": null,
+  "functions": {
+    "src/trigger/**/*.ts": {
+      "runtime": "nodejs18.x"
+    }
+  },
+  "env": {
+    "TRIGGER_PROJECT_ID": "@trigger_project_id",
+    "TRIGGER_API_URL": "@trigger_api_url"
+  }
+}
